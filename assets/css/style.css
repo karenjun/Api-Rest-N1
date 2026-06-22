@@ -64,21 +64,41 @@ body {
 }
 
 
+/*___________________________*/
 
 
 
+/* Botones */
+.todoboton {
 
-/* Botón */
-button {
-  display: block;
-  margin: 0 auto;         /* centra el botón */
   padding: 10px 20px;
   font-size: 16px;
   cursor: pointer;
 }
 
 
+.botones {
+  display: flex;
+  justify-content: center; /* centra horizontalmente */
+  gap: 30px;                /* espacio mínimo entre botones */
+  margin-top: 20px;
+}
 
+.botones button {
+  padding: 8px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Color botones seleccionados*/
+.botones button.activo {
+  background-color: #00ff00;
+  color: #000;
+  border-radius: 8px;   /* Redondez botones */
+}
+
+
+/*___________________________*/
 
 
 
