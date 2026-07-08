@@ -145,3 +145,20 @@ body {
   object-fit: cover;   /* recorta la imagen proporcionalmente */
   border-radius: 4px;  /* esquinas redondeadas */
 }
+
+
+
+
+/* Titulares de agrupación por especie.*/
+
+#cards-container h2 {
+  flex-basis: 100%;   /* ocupa todo el ancho en el flex */
+
+  background-color: #000; /* franja negra detrás */
+  color: #fff;  
+  padding: 15px;         /* espacio interno */    
+
+  margin: 40px 0 20px 0;         /* separación arriba y abajo */
+  text-align: center;     /* centrado */
+  border-radius: 4px;     /* opcional: esquinas redondeadas */
+}
